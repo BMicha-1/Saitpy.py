@@ -237,7 +237,7 @@ nav a:hover::after{width:100%}
 
 /* ---------- Меню кофе ---------- */
 .coffee-menu{background:var(--cream)}
-.coffee-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.coffee-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .coffee-item{
   background:#fff;border:1px solid var(--line);border-radius:var(--radius);
   overflow:hidden;display:flex;flex-direction:column;
@@ -283,6 +283,13 @@ nav a:hover::after{width:100%}
   position:absolute;top:20px;right:26px;
   font-family:'Playfair Display',serif;font-size:70px;font-weight:900;
   color:rgba(232,168,124,.25);line-height:1;
+}
+.review-empty{min-height:220px}
+.review-empty::before{
+  content:"Отзыв появится позже";
+  position:absolute;inset:0;
+  display:flex;align-items:center;justify-content:center;
+  color:rgba(203,184,158,.55);font-size:15px;font-style:italic;
 }
 
 /* ---------- Галерея ---------- */
@@ -405,11 +412,8 @@ footer p{font-size:14.5px}
   .hero-bg{object-position:70% center}
   .about-grid{grid-template-columns:1fr;gap:44px}
   .cards{grid-template-columns:1fr}
-  .showcase-grid{grid-template-columns:1fr 1fr}
-  .coffee-grid{grid-template-columns:1fr 1fr}
   .review-grid{grid-template-columns:1fr}
   .showcase-grid{grid-template-columns:repeat(2,1fr)}
-  .coffee-grid{grid-template-columns:repeat(3,1fr)}
   .about-quote{left:0;max-width:calc(100% - 28px)}
   .header-inner{gap:12px}
   .section{padding:64px 0}
@@ -642,6 +646,9 @@ footer p{font-size:14.5px}
         <div class="product-body">
           <h3>Ягодная тарталетка</h3>
           <p>Песочная основа, заварной крем и сезонные ягоды. Субботний бестселлер.</p>
+          <div class="product-meta"><span class="product-price">290 ₽</span><span class="product-tag">выходной</span></div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -709,35 +716,14 @@ footer p{font-size:14.5px}
     <div class="section-head">
       <span class="tag">Отзывы и кейсы</span>
       <h2>Что говорят гости и партнёры</h2>
-      <p>Более 40 000 гостей и десяток постоянных партнёров за семь лет работы.</p>
+      <p>Здесь скоро появятся настоящие отзывы наших гостей.</p>
     </div>
     <div class="review-grid">
-      <article class="review">
-        <span class="review-mark">“</span>
-        <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
-        <p>Пришла за хлебом — осталась на кофе. Багет на закваске хрустит так, как не хрустел ни один багет в моей жизни. Теперь по субботам вся семья ждёт «свой» каравай.</p>
-        <div class="review-author">
-          <div class="avatar">ЕК</div>
-          <div><b>Екатерина К.</b><span>постоянный гость, 3 года</span></div>
-        </div>
+      <article class="review review-empty" aria-label="Место для отзыва">
       </article>
-      <article class="review">
-        <span class="review-mark">“</span>
-        <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
-        <p>Кейс: кофейня «Тёплый угол» заказывает у нас круассаны уже полтора года. Сначала — 60 штук в выходные, теперь — 300 ежедневно. Возвратов нет, брака нет, гости кофейни спрашивают, откуда выпечка.</p>
-        <div class="review-author">
-          <div class="avatar">АП</div>
-          <div><b>Артём П.</b><span>владелец кофейни «Тёплый угол»</span></div>
-        </div>
+      <article class="review review-empty" aria-label="Место для отзыва">
       </article>
-      <article class="review">
-        <span class="review-mark">“</span>
-        <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
-        <p>Кейс: оформили через заявку свадебный пирог и хлебную корзину на 120 гостей. Команда всё организовала за десять дней: дегустация, эскизы, доставка к сроку с точностью до минуты. Гости разбрали корзину за первый час.</p>
-        <div class="review-author">
-          <div class="avatar">МС</div>
-          <div><b>Мария и Сергей</b><span>заказ на свадьбу, июнь 2026</span></div>
-        </div>
+      <article class="review review-empty" aria-label="Место для отзыва">
       </article>
     </div>
   </div>
